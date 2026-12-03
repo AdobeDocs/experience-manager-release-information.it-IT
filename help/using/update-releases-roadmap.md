@@ -24,7 +24,7 @@ level_v2:
 source-git-commit: 1ad2d335425f6b3b89073449ff17d50dec880e19
 workflow-type: tm+mt
 source-wordcount: '1325'
-ht-degree: 86%
+ht-degree: 88%
 ---
 # Roadmap delle versioni di [!DNL Experience Manager] {#aem-releases-roadmap}
 
