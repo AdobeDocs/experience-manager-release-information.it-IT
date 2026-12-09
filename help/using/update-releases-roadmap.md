@@ -22,9 +22,9 @@ level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
 source-git-commit: 1ad2d335425f6b3b89073449ff17d50dec880e19
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1325'
-ht-degree: 88%
+ht-degree: 100%
 ---
 # Roadmap delle versioni di [!DNL Experience Manager] {#aem-releases-roadmap}
 
@@ -61,20 +61,20 @@ Le prossime versioni di [!DNL Experience Manager] as a [!DNL Cloud Service] sono
 | Versione di manutenzione [29023](https://experienceleague.adobe.com/it/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-10-0#release-29023) | Aggiornamento automatico | 26-28 ottobre 2026 | Aggiornata |
 | Versione funzionale [2026.10.0](https://experienceleague.adobe.com/it/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-10-0) | Attivazione della funzione | 29 ottobre 2026 | Attivata |
 | Versione di manutenzione [29251](https://experienceleague.adobe.com/it/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-11-0#release-29251) | Aggiornamento automatico | 9-11 novembre 2026 | Aggiornata |
-| Versione funzionalità [2026.11.0](https://experienceleague.adobe.com/it/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current) | Attivazione della funzione | 19 novembre 2026 | Attivata |
+| Versione funzionale [2026.11.0](https://experienceleague.adobe.com/it/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current) | Attivazione della funzione | 19 novembre 2026 | Attivata |
 
 ### Versioni [!DNL Cloud Service] prossime {#upcoming}
 
 | Versione | Evento | Pianificazione | Stato |
 |---|---|---|---|
-| Versione di manutenzione [29643](https://experienceleague.adobe.com/it/docs/experience-manager-cloud-service/content/release-notes/maintenance/latest) | Aggiornamento automatico | 7-9 dicembre 2026 | Target |
+| Versione di manutenzione [29643](https://experienceleague.adobe.com/it/docs/experience-manager-cloud-service/content/release-notes/maintenance/latest) | Aggiornamento automatico | 7-9 dicembre 2026 | Puntuale |
 | Versione funzionale 2026.12.0 | Attivazione della funzione | 10 dicembre 2026 | Puntuale |
 | Versione di manutenzione | Aggiornamento automatico | 11-13 gennaio 2027 | Puntuale |
-| Versione di manutenzione | Aggiornamento automatico | 25-27 gennaio 2027 | Target |
-| Versione di funzioni 2027.1.0 | Attivazione della funzione | 28 gennaio 2027 | Puntuale |
+| Versione di manutenzione | Aggiornamento automatico | 25-27 gennaio 2027 | Puntuale |
+| Versione funzionale 2027.1.0 | Attivazione della funzione | 28 gennaio 2027 | Puntuale |
 | Versione di manutenzione | Aggiornamento automatico | 8-10 febbraio 2027 | Puntuale |
-| Versione di manutenzione | Aggiornamento automatico | 22-24 febbraio 2027 | Target |
-| Versione 2027.2.0 delle funzioni | Attivazione della funzione | 25 febbraio 2027 | Puntuale |
+| Versione di manutenzione | Aggiornamento automatico | 22-24 febbraio 2027 | Puntuale |
+| Versione funzionale 2027.2.0 | Attivazione della funzione | 25 febbraio 2027 | Puntuale |
 
 >[!CAUTION]
 >
@@ -98,14 +98,14 @@ Gli aggiornamenti di [!DNL Experience Manager] 6.5 LTS vengono forniti attravers
 | [!DNL Experience Manager] 6.5 LTS [Service Pack 1](https://experienceleague.adobe.com/it/docs/experience-manager-65-lts/content/release-notes/release-notes) | 6.5.LTS.SP1 | Service Pack | 28 agosto 2025 | Attivata |
 | [!DNL Experience Manager] 6.5 LTS [Service Pack 2](https://experienceleague.adobe.com/it/docs/experience-manager-65-lts/content/release-notes/release-notes) | 6.5.LTS.SP2 | Service Pack | venerdì 19 febbraio 2026 | Attivata |
 | [!DNL Experience Manager] 6.5 LTS [Service Pack 3](https://experienceleague.adobe.com/it/docs/experience-manager-65-lts/content/release-notes/release-notes) | 6.5.LTS.SP3 | Service Pack | 20 agosto 2026 | Attivata |
-| [!DNL Experience Manager] 6.5 LTS Service Pack 4 | 6.5.LTS.SP4 | Service Pack | 18 febbraio 2027 | Target |
-| [!DNL Experience Manager] 6.5 LTS Service Pack 5 | 6.5.LTS.SP5 | Service Pack | 20 maggio 2027 | Target |
-| [!DNL Experience Manager] 6.5 LTS Service Pack 6 | 6.5.LTS.SP6 | Service Pack | 19 agosto 2027 | Target |
-| [!DNL Experience Manager] 6.5 LTS Service Pack 7 | 6.5.LTS.SP7 | Service Pack | 18 novembre 2027 | Target |
+| [!DNL Experience Manager] 6.5 LTS Service Pack 4 | 6.5.LTS.SP4 | Service Pack | 18 febbraio 2027 | Puntuale |
+| [!DNL Experience Manager] 6.5 LTS Service Pack 5 | 6.5.LTS.SP5 | Service Pack | 20 maggio 2027 | Puntuale |
+| [!DNL Experience Manager] 6.5 LTS Service Pack 6 | 6.5.LTS.SP6 | Service Pack | 19 agosto 2027 | Puntuale |
+| [!DNL Experience Manager] 6.5 LTS Service Pack 7 | 6.5.LTS.SP7 | Service Pack | 18 novembre 2027 | Puntuale |
 
 >[!NOTE]
 >
-> Adobe consiglia di adottare ogni Service Pack di AEM 6.5 LTS non appena sarà disponibile. Pianifica aggiornamenti trimestrali per sfruttare le funzioni, i miglioramenti e le correzioni di bug più recenti.
+> Adobe consiglia di adottare ciascun Service Pack di AEM 6.5 LTS non appena sarà disponibile. Pianifica aggiornamenti trimestrali per beneficiare delle funzioni, dei miglioramenti e delle correzioni di bug più recenti.
 > 
 > Le correzioni di sicurezza sono disponibili solo per il service pack più recente.
 
